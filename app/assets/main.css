@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@page {
+    size: A4;
+    margin: 0;
+}
+
+@media print {
+    body {
+        background: #ffffff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .cv-page {
+        break-after: page;
+        page-break-after: always;
+    }
+
+    .cv-page:last-child {
+        break-after: auto;
+        page-break-after: auto;
+    }
+}
