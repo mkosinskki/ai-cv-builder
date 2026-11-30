@@ -73,7 +73,7 @@ export const HEADER_STYLES = [
     {
         id: "pill",
         name: "Etykieta + linia",
-        desc: "Tytuł w kolorowym bloku z linią (styl FlowCV)",
+        desc: "Tytuł w kolorowym bloku z linią",
     },
     {
         id: "accent-left",

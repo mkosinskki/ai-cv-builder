@@ -309,7 +309,7 @@ watch(
         <div ref="measureContainer" aria-hidden="true"
             class="pointer-events-none fixed left-[-9999px] top-0 w-[180mm] text-[10pt] leading-normal opacity-0 print:hidden">
             <CvBlockRenderer v-for="block in blocks" :key="block.key" :block="block" :header-style="headerStyle"
-                :tech-style="techStyle" />
+                :tech-style="techStyle" :text-align="textAlign" />
         </div>
 
         <div v-if="isEmptyCv"
@@ -333,7 +333,7 @@ watch(
                     <article :style="scaledArticleStyle"
                         class="cv-page flex h-[297mm] w-[210mm] flex-col overflow-hidden bg-white px-[15mm] py-[14mm] text-[10pt] leading-normal text-slate-900 shadow-xl ring-1 ring-slate-200 print:m-0 print:h-[296.5mm] print:w-[210mm] print:transform-none! print:shadow-none print:ring-0">
                         <CvBlockRenderer v-for="(block, bIndex) in pageBlocks" :key="block.key" :block="block"
-                            :header-style="headerStyle" :tech-style="techStyle" :class="[
+                            :header-style="headerStyle" :tech-style="techStyle" :text-align="textAlign" :class="[
                                 block.isFooter ? 'mt-auto pt-4' : '',
                                 !block.isFooter && bIndex > 0 ? (block.isSectionStart ? 'mt-6.5' : 'mt-4') : '',
                             ]" />
